@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReCampus privacy policy</title>
+<meta name="description" content="What data the ReCampus app collects, how it is used, and how to delete your account.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--ink:#14201c;--mute:#4b5b56;--band:#0f6b5c;--soft:#eaf4f1;--line:#d5e3df}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0e1513;--ink:#e6eeeb;--mute:#a3b3ae;--band:#0c4a40;--soft:#15221f;--line:#24332f}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Red Hat Text",system-ui,sans-serif}
+h1,h2{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+header{background:var(--band);color:#fff;padding:48px 0 40px}
+header h1{font-size:clamp(32px,6vw,48px)}
+header p{margin:12px 0 0;color:#d6efe9;max-width:60ch}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:28px}
+.sum div{background:rgba(255,255,255,.1);border-radius:12px;padding:14px 16px;font-size:15px}
+.sum b{display:block;font-size:16px}
+nav{border-bottom:1px solid var(--line);background:var(--bg)}
+nav div{display:flex;gap:18px;padding:12px 20px;max-width:760px;margin:0 auto;white-space:nowrap;font-size:15px;overflow-x:auto}
+nav a{text-decoration:none;color:var(--mute)}
+nav a:hover{color:var(--ink)}
+@media (min-width:900px){nav{position:sticky;top:0}}
+main section{padding:28px 0;border-bottom:1px solid var(--line)}
+main h2{font-size:26px;margin-bottom:12px}
+main ul{padding-left:20px}
+main li{margin:6px 0}
+.note{background:var(--soft);border-radius:12px;padding:14px 16px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>ReCampus privacy policy</h1>
+    <p>ReCampus is the app for the smart recycling bins at the University of the Future in Egypt (UFE). This page explains what the app collects, why, and how to delete your account.</p>
+    <div class="sum">
+      <div><b>No ads, no selling</b>We never sell your data or show ads.</div>
+      <div><b>Students and staff only</b>Students need a @ufe.edu.eg email. Staff need a code from the ReCampus team.</div>
+      <div><b>Delete anytime</b>In the app, or by email. <a href="#delete">How to delete</a></div>
+    </div>
+    <p style="font-size:14px">Last updated: 26 December 2026</p>
+  </div>
+</header>
+
+<nav><div><a href="#collect">What we collect</a><a href="#use">How we use it</a><a href="#share">Sharing</a><a href="#keep">Storage</a><a href="#delete">Delete your account</a><a href="#contact">Contact</a></div></nav>
+
+<main class="wrap">
+<section id="collect">
+  <h2>What we collect</h2>
+  <table>
+    <tr><th>Data</th><th>Why</th></tr>
+    <tr><td>Full name and Student ID</td><td>To identify you and show your name on the leaderboard</td></tr>
+    <tr><td>Email address and password (UFE email for students)</td><td>To create your account and sign you in. Passwords are stored hashed by our login provider; we cannot read them.</td></tr>
+    <tr><td>University ID card number (RFID)</td><td>To link your card so the smart bin knows who is recycling</td></tr>
+    <tr><td>Recycling history</td><td>The type of item (plastic, paper, metal or rejected), which bin, and when, to give you points</td></tr>
+    <tr><td>Points and rewards redeemed</td><td>To keep your balance and history</td></tr>
+    <tr><td>Rewards handed over</td><td>Which staff member gave a reward and when, so each reward code is used once</td></tr>
+  </table>
+  <p><b>Phone camera:</b> the app uses the camera only when a staff member opens the scanner to read a reward QR code. The code is read on the phone; no photos or videos are saved or sent. Students are not asked for the camera.</p>
+  <p>We do not collect your location, contacts, photos, files, or device advertising ID. The bin's camera looks at the item you drop in to sort it; these images are used only for sorting and are not linked to your account.</p>
+</section>
+
+<section id="use">
+  <h2>How we use it</h2>
+  <ul>
+    <li>Run your account, sign-in and password reset emails.</li>
+    <li>Record what you recycle and add points to your balance.</li>
+    <li>Show the campus leaderboard and let you redeem rewards.</li>
+    <li>Keep the system safe, for example blocking repeated failed logins.</li>
+  </ul>
+</section>
+
+<section id="share">
+  <h2>Who can see your data</h2>
+  <ul>
+    <li><b>Other students</b> see only your name and points on the leaderboard.</li>
+    <li><b>Reward staff</b> see your name, Student ID and the reward when they scan your code, and in the list of rewards given that day.</li>
+    <li><b>The ReCampus team</b> can see account data to run and fix the system.</li>
+    <li><b>Supabase</b> hosts our database and login service on servers in the EU (Ireland). It processes data only on our behalf.</li>
+  </ul>
+  <p class="note">We do not sell, rent or trade your data, and we do not use it for advertising.</p>
+</section>
+
+<section id="keep">
+  <h2>Storage and security</h2>
+  <p>Data is sent over encrypted connections (HTTPS) and stored in a database where each student can read only their own records, and staff can see only reward codes. We keep your data while your account exists. When you delete your account, your profile, card link, recycling history, points and redemptions are deleted permanently.</p>
+</section>
+
+<section id="delete">
+  <h2>Delete your account</h2>
+  <p><b>In the app:</b> open ReCampus, tap the account icon at the top right, choose <b>Delete my account</b> at the bottom of the page, then type DELETE to confirm. In older versions, the icon is a menu (⋮). Your account and all its data are deleted at once.</p>
+  <p><b>Without the app:</b> email <a href="mailto:recampus.app@gmail.com">recampus.app@gmail.com</a> from the email of your account with the subject "Delete my ReCampus account" (students: add your Student ID). We delete the account within 7 days and reply to confirm.</p>
+  <p>Deleted data cannot be recovered. Nothing is kept after deletion.</p>
+</section>
+
+<section id="contact">
+  <h2>Children, changes and contact</h2>
+  <p>ReCampus is for UFE university students and reward staff and is not intended for children under 13. If we change this policy, we will update the date at the top of this page.</p>
+  <p>Questions: <a href="mailto:recampus.app@gmail.com">recampus.app@gmail.com</a>. ReCampus is a graduation project at the University of the Future in Egypt.</p>
+</section>
+</main>
+</body>
+</html>
